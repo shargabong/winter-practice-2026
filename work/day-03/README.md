@@ -23,11 +23,12 @@
 | Снимки реестра и сводки | `screens/leads/`, `screens/reports/` |
 | Приёмник заявок | `apps-script/Code.gs` |
 | Презентация к защите | `presentation/zashchita.pdf` |
+| Бланк курсовой | `docs/kursovaya.md` |
 | Схема работы | `docs/scheme.png` |
 
 Таблица заявок: https://docs.google.com/spreadsheets/d/1a_8bE8yNAUEv_LVF7xW1KE6zA-rwzPtjSq_VrvoXBSE/edit?usp=sharing
 
-Бланк курсовой и файл презентации сдаются отдельно, в репозитории их нет.
+Бланк курсовой лежит в репозитории проекта в docs/kursovaya.md, презентация в presentation/zashchita.pdf.
 
 ## Что сделано за день
 
