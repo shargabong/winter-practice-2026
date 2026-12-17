@@ -22,6 +22,11 @@
 | Снимки событий DebugView | `screens/ga4/` |
 | Снимки реестра и сводки | `screens/leads/`, `screens/reports/` |
 | Приёмник заявок | `apps-script/Code.gs` |
+| Презентация к защите | `presentation/zashchita.pptx` и `presentation/zashchita.pdf` |
+| Схема работы | `docs/scheme.png` |
+| Бланк курсовой с ссылками | `docs/kursovaya.md` |
+
+Таблица заявок: https://docs.google.com/spreadsheets/d/1a_8bE8yNAUEv_LVF7xW1KE6zA-rwzPtjSq_VrvoXBSE/edit?usp=sharing
 
 ## Что сделано за день
 
